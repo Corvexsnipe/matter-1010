@@ -1,0 +1,47 @@
+:global(.brand) .logo {
+  display: block;
+  width: auto;
+  max-width: 42vw;
+  height: 38px;
+  margin: 0;
+  object-fit: contain;
+  object-position: left center;
+}
+.lockup { gap: 2px; }
+:global(.panel-shell.collapsed) .logo { width: 32px; }
+@media (max-width: 900px) {
+  :global(.panel-shell.collapsed) .logo { width: 180px; }
+}
+.editor { display: grid; gap: 22px; max-width: 760px; }
+.previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.preview { --ink: #092d22; padding: 20px; border: 1px solid #ded7c8; border-radius: 10px; background: #fbf6ed; min-width: 0; }
+.preview > span { display: block; margin-bottom: 20px; color: #626b61; font-size: 11px; }
+.previewContent { min-height: 60px; display: flex; align-items: center; }
+.previewContent img { display: block; max-width: 100%; width: 180px; height: 48px; object-fit: contain; object-position: left center; }
+.previewDark { --ink: #f0f1f2; background: #092d22; border-color: #234738; }
+.previewDark > span { color: #d6dfd5; }
+.selected { display: grid; gap: 12px; padding: 18px; border: 1px dashed var(--line); border-radius: 10px; }
+.selected img { max-width: 100%; width: 240px; height: 100px; object-fit: contain; background: #fbf6ed; border-radius: 6px; }
+.selected p { font-size: 12px; overflow-wrap: anywhere; }
+.editor input[type="file"] { max-width: 100%; }
+.editor .help { font-size: 12px; line-height: 1.8; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.faviconPreview img { width: 64px; height: 64px; }
+.browserTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 240px;
+  padding: 8px 12px;
+  border: 1px solid #d9cec0;
+  border-bottom: 0;
+  border-radius: 9px 9px 0 0;
+  background: #f7f1e7;
+  color: #33443b;
+}
+.browserTab img { width: 20px; height: 20px; flex-shrink: 0; }
+.browserTab span { overflow: hidden; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.faviconFile { width: 96px; height: 96px; }
+@media (max-width: 600px) {
+  .previews { grid-template-columns: 1fr; }
+}
